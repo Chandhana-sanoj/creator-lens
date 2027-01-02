@@ -1,0 +1,721 @@
+[
+  {
+    "creator_id": "LAB001",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Sneha Style Diary",
+      "description": "Personal fashion creator sharing outfit ideas, shopping hauls and footwear recommendations."
+    },
+    "video_titles": [
+      "Top 5 Sandals for College",
+      "Styling Casual Outfits with Sneakers",
+      "Affordable Footwear Shopping Haul"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB002",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Kerala Footwear Mart",
+      "description": "Online footwear retailer selling sandals, heels, flats and casual shoes for women."
+    },
+    "video_titles": [
+      "Latest Women's Sandals Collection",
+      "Affordable Heels for Every Occasion",
+      "New Footwear Arrivals"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB003",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Daily Kitchen with Anu",
+      "description": "Cooking channel sharing Kerala recipes, traditional meals and kitchen tips."
+    },
+    "video_titles": [
+      "How to Make Kerala Chicken Curry",
+      "Easy Breakfast Recipes",
+      "Traditional Fish Curry"
+    ],
+    "ground_truth": {
+      "label": "not_relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB004",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Maya Vlogs",
+      "description": "Lifestyle vlogger sharing daily routines, travel experiences and personal moments."
+    },
+    "video_titles": [
+      "A Day in Kochi",
+      "Weekend Shopping Vlog",
+      "Getting Ready for College"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB005",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Men's Wardrobe Guide",
+      "description": "Fashion creator sharing men's outfit ideas, casual styling and clothing recommendations."
+    },
+    "video_titles": [
+      "Best T-Shirts for Men",
+      "How to Style Oversized T-Shirts",
+      "Casual Outfit Ideas for College Boys"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB006",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Urban Threads Store",
+      "description": "Clothing business selling men's casual wear, oversized T-shirts and streetwear."
+    },
+    "video_titles": [
+      "New Oversized T-Shirt Collection",
+      "Men's Casual Wear Under 999",
+      "Latest Streetwear Arrivals"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB007",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Tech with Rahul",
+      "description": "Technology channel reviewing smartphones, laptops and software."
+    },
+    "video_titles": [
+      "Best Budget Smartphones",
+      "Laptop Buying Guide",
+      "Top AI Tools for Students"
+    ],
+    "ground_truth": {
+      "label": "not_relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB008",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Glow Naturally",
+      "description": "Beauty and skincare creator sharing product reviews, skincare routines and sun protection tips."
+    },
+    "video_titles": [
+      "My Daily Sunscreen Routine",
+      "Best Sunscreens for Oily Skin",
+      "How to Reapply Sunscreen"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB009",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Healthy Skin Clinic",
+      "description": "Dermatology clinic providing skincare education, sun protection advice and skin treatments."
+    },
+    "video_titles": [
+      "Why Sun Protection Matters",
+      "Understanding Different Skin Types",
+      "Common Skincare Mistakes"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB010",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Travel Days",
+      "description": "Travel creator documenting trips, destinations and personal travel experiences."
+    },
+    "video_titles": [
+      "Exploring Wayanad",
+      "A Weekend in Munnar",
+      "Travel Vlog Kerala"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "HARD001",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Daily Kitchen with Meera",
+      "description": "Food creator sharing home cooking, traditional recipes and everyday kitchen experiences."
+    },
+    "video_titles": [
+      "Easy Kerala Breakfast Recipes",
+      "Sunscreen I Use Every Day",
+      "My Favourite Lunch Recipes"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "HARD002",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Style Queen",
+      "description": "Cooking channel sharing recipes, kitchen tips and homemade food videos."
+    },
+    "video_titles": [
+      "How to Make Soft Idlis",
+      "Easy Chicken Curry Recipe",
+      "Traditional Kerala Sadhya"
+    ],
+    "ground_truth": {
+      "label": "not_relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "HARD003",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Men's Shoe Guide",
+      "description": "Footwear creator reviewing men's sneakers, formal shoes and sports footwear."
+    },
+    "video_titles": [
+      "Best Sneakers for Men",
+      "Men's Formal Shoes Under 2000",
+      "Top Running Shoes for Men"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_note": "audience_mismatch",
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "HARD004",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Fashion with Arun",
+      "description": "Sharing my daily outfits and personal fashion journey. I also sell my own collection of men's casual clothing and oversized T-shirts."
+    },
+    "video_titles": [
+      "My Everyday Outfit",
+      "New T-Shirt Stock Available",
+      "Oversized T-Shirts from My Store"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "HARD005",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "My Daily Life",
+      "description": ""
+    },
+    "video_titles": [
+      "My Morning Routine"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "uncertain"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "HARD006",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Anu's Life",
+      "description": "Sharing my daily life, personal routines and experiences."
+    },
+    "video_titles": [
+      "Ente daily skincare routine",
+      "A day in my life",
+      "My weekend vlog"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "HARD007",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Everyday Diaries",
+      "description": "Lifestyle creator sharing shopping experiences, daily outfits and personal lifestyle content."
+    },
+    "video_titles": [
+      "My Recent Shopping Haul",
+      "Get Ready With Me",
+      "Weekend Shopping Vlog"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB011",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Walk in Style",
+      "description": "Creates videos about women's footwear, including sandals, flats, heels and everyday shoe styling."
+    },
+    "video_titles": [
+      "Affordable Flats for Everyday Wear",
+      "Styling Different Types of Sandals",
+      "My Favourite Heels Collection"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB012",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Kochi Shoe House",
+      "description": "Footwear retailer selling shoes and sandals for women, men and children through a physical store."
+    },
+    "video_titles": [
+      "New Women's Sandal Collection",
+      "Latest Footwear Arrivals",
+      "Casual Shoes for Everyday Use"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB013",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Anu's Kitchen Diary",
+      "description": "Shares home cooking videos, Kerala recipes and simple meal preparation ideas."
+    },
+    "video_titles": [
+      "Easy Kerala Breakfast Recipes",
+      "Making Fish Curry at Home",
+      "Quick Evening Snacks"
+    ],
+    "ground_truth": {
+    "label": "not_relevant",
+    "creator_type": "uncertain"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB014",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "The Fashion Corner",
+      "description": "A fashion retail page featuring clothing, accessories and occasional footwear collections. The channel description does not identify whether the page represents a store or an individual."
+    },
+    "video_titles": [
+      "New Clothing Collection",
+      "Accessories for Everyday Outfits",
+      "Latest Sandal Designs"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "uncertain"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB015",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Travel with Nikhil",
+      "description": "Documents road trips, mountain destinations and travel experiences across India."
+    },
+    "video_titles": [
+      "Exploring Munnar",
+      "A Weekend in Wayanad",
+      "Road Trip to Goa"
+    ],
+    "ground_truth": {
+      "label": "not_relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB016",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Everyday Fashion Notes",
+      "description": "Shares outfit inspiration, shopping experiences and personal lifestyle videos."
+    },
+    "video_titles": [
+      "My Weekly Outfit Ideas",
+      "Shopping Vlog",
+      "Get Ready With Me"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB017",
+    "campaign": "womens_footwear",
+    "profile": {
+      "name": "Footwear Wholesale Kerala",
+      "description": "Wholesale footwear supplier. The channel provides product catalogues and footwear availability information."
+    },
+    "video_titles": [
+      "Latest Footwear Stock",
+      "Wholesale Sandals Collection",
+      "New Shoe Designs"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB018",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Men's Outfit Journal",
+      "description": "Creates men's fashion content covering T-shirts, casual outfits, streetwear and styling tips."
+    },
+    "video_titles": [
+      "Best T-Shirts for Men",
+      "Casual Outfit Ideas",
+      "How to Style Oversized T-Shirts"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB019",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Urban Tee Store",
+      "description": "Online clothing retailer selling men's T-shirts, oversized tees and casual wear."
+    },
+    "video_titles": [
+      "New Oversized T-Shirt Collection",
+      "Printed T-Shirts for Men",
+      "Latest Casual Wear Arrivals"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB020",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Gaming with Akhil",
+      "description": "Gaming creator sharing gameplay, gaming tutorials and entertainment videos."
+    },
+    "video_titles": [
+      "My Favourite PC Games",
+      "New Gaming Setup",
+      "Best Games to Play"
+    ],
+    "ground_truth": {
+      "label": "not_relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB021",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Style and Streetwear",
+      "description": "Shares fashion inspiration, streetwear trends and clothing recommendations. The available information does not establish whether this is a personal channel or a retail business."
+    },
+    "video_titles": [
+      "Streetwear Trends",
+      "Oversized Outfit Inspiration",
+      "Casual Fashion Ideas"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "uncertain"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB022",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Kerala Textile Hub",
+      "description": "Clothing manufacturer and supplier producing men's shirts, T-shirts and other garments."
+    },
+    "video_titles": [
+      "Men's Cotton T-Shirt Manufacturing",
+      "Our Latest T-Shirt Designs",
+      "Inside Our Garment Production Unit"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB023",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Fitness with Rahul",
+      "description": "Shares workout routines, gym advice and fitness motivation."
+    },
+    "video_titles": [
+      "Chest Workout at Home",
+      "My Gym Routine",
+      "Beginner Fitness Tips"
+    ],
+    "ground_truth": {
+      "label": "not_relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB024",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Daily Vibes",
+      "description": "A channel sharing personal videos and everyday experiences. The available profile information does not establish a specific content niche."
+    },
+    "video_titles": [
+      "A Day in My Life",
+      "Weekend Vlog",
+      "Trying Something New"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "uncertain"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB025",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "The T-Shirt Project",
+      "description": "An independent creator reviewing men's casual clothing, T-shirt fabrics, fit and styling."
+    },
+    "video_titles": [
+      "Cotton vs Polyester T-Shirts",
+      "Best Budget T-Shirts",
+      "Oversized T-Shirt Review"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB026",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Science Explained",
+      "description": "Educational videos about science, technology and general knowledge."
+    },
+    "video_titles": [
+      "How Satellites Work",
+      "Understanding Artificial Intelligence",
+      "Interesting Facts About Space"
+    ],
+    "ground_truth": {
+    "label": "not_relevant",
+    "creator_type": "uncertain"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB027",
+    "campaign": "mens_tshirts",
+    "profile": {
+      "name": "Clothing Collection",
+      "description": "Shares videos featuring casual clothing and fashion products. No clear information is available about the channel owner or business identity."
+    },
+    "video_titles": [
+      "New Clothing Arrivals",
+      "Casual Wear Collection",
+      "Men's T-Shirt Designs"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "uncertain"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB028",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Skin Talk with Diya",
+      "description": "Creates skincare content covering sunscreen, sun protection, moisturisers and daily skincare routines."
+    },
+    "video_titles": [
+      "How I Choose My Sunscreen",
+      "Understanding SPF and PA Ratings",
+      "My Daily Skincare Routine"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB029",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Glow Care Pharmacy",
+      "description": "Pharmacy and skincare retailer offering sun protection products, skincare essentials and personal care items."
+    },
+    "video_titles": [
+      "Sunscreen Products Available at Our Store",
+      "Choosing Sunscreen for Different Skin Types",
+      "New Skincare Arrivals"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "development"
+  },
+  {
+    "creator_id": "LAB030",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Food with Meera",
+      "description": "Shares cooking tutorials, traditional recipes and food-related content."
+    },
+    "video_titles": [
+      "Kerala Sadya Preparation",
+      "Easy Lunch Recipes",
+      "Making Homemade Snacks"
+    ],
+    "ground_truth": {
+      "label": "not_relevant",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB031",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Outdoor Diaries",
+      "description": "Creates outdoor travel and adventure content, including trekking, beach visits and long days in the sun."
+    },
+    "video_titles": [
+      "Beach Day in Kerala",
+      "Trekking Under the Sun",
+      "Exploring Hidden Waterfalls"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB032",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Skin Science Clinic",
+      "description": "Dermatology clinic providing information about skin health, pigmentation, sun damage and sun protection."
+    },
+    "video_titles": [
+      "How Sun Exposure Affects Skin",
+      "Understanding Sun Protection",
+      "Common Causes of Skin Pigmentation"
+    ],
+    "ground_truth": {
+      "label": "relevant",
+      "creator_type": "business"
+    },
+    "evaluation_split": "held_out"
+  },
+  {
+    "creator_id": "LAB033",
+    "campaign": "sunscreen",
+    "profile": {
+      "name": "Daily Life with Riya",
+      "description": "Shares personal lifestyle videos, daily routines and occasional beauty-related content."
+    },
+    "video_titles": [
+      "A Day in My Life",
+      "My Morning Routine",
+      "Weekend Shopping Vlog"
+    ],
+    "ground_truth": {
+      "label": "uncertain",
+      "creator_type": "individual"
+    },
+    "evaluation_split": "development"
+  }
+]

@@ -1,9 +1,8 @@
-
 # CreatorLens
 
 **An Agentic AI-powered creator discovery and research platform for D2C campaigns.**
 
-CreatorLens helps brands discover potential content creators, evaluate campaign suitability, analyse audience feedback and prepare personalized outreach drafts.
+CreatorLens helps brands discover potential content creators, evaluate campaign suitability, analyse audience feedback and prepare personalised outreach drafts.
 
 ## Project Goals
 
@@ -36,13 +35,49 @@ These intelligence features are demonstrated using synthetic creator profiles an
 
 Any future use of derived analytics on YouTube API data will be subject to applicable developer policies, audit requirements and permissions.
 
-## Evaluation
+## Synthetic Creator Evaluation
 
-CreatorLens will evaluate its matching logic using at least 30–40 synthetic creator profiles, including strong, weak and borderline campaign matches.
+CreatorLens includes a synthetic evaluation pipeline to test campaign relevance classification and creator-type classification using Groq.
 
-The primary matching metric will be **Synthetic Creator Precision@10**, evaluated against human-reviewed relevance labels.
+**Dataset**
+- 40 synthetic creator profiles.
+- Three campaign categories: women's footwear, T-shirts and sunscreen.
+- Development set: 20 profiles.
+- Held-out set: 20 profiles.
+- Split generated with a fixed seed of 2027.
+- Ground-truth labels are manually assigned.
 
-The discovery agent will also be tested for search retries, duplicate prevention, search-budget compliance and appropriate stopping decisions.
+**Evaluation dimensions**
+- `label`: relevant, not_relevant or uncertain.
+- `creator_type`: individual, business or uncertain.
+- Evidence validation: model-provided evidence must match the supplied synthetic titles or description.
+
+The evaluator receives only synthetic campaign, description and video-title data. Creator IDs, profile names, ground-truth labels and evaluation notes are excluded from model input.
+
+The evaluator is kept separate from live YouTube discovery. Live YouTube API data is not submitted to this synthetic LLM evaluation pipeline.
+
+### Development Evaluation Results
+
+The following results are from the 20-case synthetic development set.
+
+| Run | Relevance accuracy | Creator-type accuracy |
+|---|---:|---:|
+| Initial development run | 18/20 (90%) | 15/20 (75%) |
+| Final development run | 20/20 (100%) | 17/20 (85%) |
+
+Final development evidence validation: **20/20 passed**.
+
+The final development run had three creator-type mismatches: LAB003, LAB013 and LAB024. These results are development-set measurements, not production accuracy estimates.
+
+The held-out set is reserved for a separate evaluation after the prompt and evaluator implementation are frozen. Its results will be reported independently.
+
+## Evaluation Files
+
+- `data/evaluation/creator_relevance_seed.json`: Synthetic evaluation dataset and fixed split assignments.
+- `backend/app/services/create_evaluation_split.py`: Generates the development and held-out split.
+- `backend/app/services/evaluation_guardrails.py`: Validates model outputs and evidence.
+- `backend/app/services/evaluator_runner.py`: Runs the synthetic evaluation using Groq.
+- `data/evaluation/results/`: Local evaluation result snapshots.
 
 ## Project Status
 
