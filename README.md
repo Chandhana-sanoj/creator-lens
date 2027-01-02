@@ -58,18 +58,34 @@ The evaluator is kept separate from live YouTube discovery. Live YouTube API dat
 
 ### Development Evaluation Results
 
-The following results are from the 20-case synthetic development set.
+### Evaluation Results
 
-| Run | Relevance accuracy | Creator-type accuracy |
-|---|---:|---:|
-| Initial development run | 18/20 (90%) | 15/20 (75%) |
-| Final development run | 20/20 (100%) | 17/20 (85%) |
+The synthetic dataset contains 40 manually labelled creator profiles, divided into 20 development and 20 held-out cases using a fixed seed of 2027.
 
-Final development evidence validation: **20/20 passed**.
+**Development set**
 
-The final development run had three creator-type mismatches: LAB003, LAB013 and LAB024. These results are development-set measurements, not production accuracy estimates.
+| Metric | Result |
+|---|---:|
+| Relevance accuracy | 20/20 (100%) |
+| Creator-type accuracy | 17/20 (85%) |
+| Evidence validation | 20/20 passed |
 
-The held-out set is reserved for a separate evaluation after the prompt and evaluator implementation are frozen. Its results will be reported independently.
+Three creator-type mismatches remained: LAB003, LAB013 and LAB024.
+
+**Held-out set**
+
+| Metric | Result |
+|---|---:|
+| Relevance accuracy | 20/20 (100%) |
+| Creator-type accuracy | 19/20 (95%) |
+| Evidence validation | 20/20 passed |
+| Execution failures | 0 |
+
+The only held-out mismatch was LAB015, where the ground-truth creator type was `individual` and the model predicted `uncertain`.
+
+The evaluator prompt was frozen before the held-out run and was not modified after observing its results.
+
+**Limitations:** These results measure performance on a small, manually constructed synthetic dataset. They should not be interpreted as production accuracy or evidence of equivalent performance on real YouTube creator profiles.
 
 ## Evaluation Files
 
